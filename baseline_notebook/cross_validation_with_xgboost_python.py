@@ -17,11 +17,11 @@ import xgboost as xgb
 
 x_train = pd.read_csv(
     'diabetes+130-us+hospitals+for+years+1999-2008/diabetic_data.csv',
-    na_values='?', keep_default_na=False)  # keep the literal 'None' labels
+    na_values='?', keep_default_na=False)  # PATCH:keep the literal 'None' labels
 
 x_train = x_train.drop(['encounter_id', 'patient_nbr'], axis=1)
 
-# pandas 3 uses a strict string dtype that rejects the int assignments below;
+# PATCH: pandas 3 uses a strict string dtype that rejects the int assignments below;
 # plain object columns behave like older pandas.
 for c in x_train.select_dtypes(exclude='number').columns:
     x_train[c] = x_train[c].astype(object)
@@ -95,11 +95,13 @@ for c in categoricals:
     x_train[c] = pd.Categorical(x_train[c]).codes
 
 
-x_train.loc[x_train.readmitted != 'NO', 'readmitted'] = 0
-x_train.loc[x_train.readmitted == 'NO', 'readmitted'] = 1
+# x_train.loc[x_train.readmitted != 'NO', 'readmitted'] = 0
+# x_train.loc[x_train.readmitted == 'NO', 'readmitted'] = 1
 
-# x_train.loc[x_train.readmitted != '<30','readmitted'] = 0;
-# x_train.loc[x_train.readmitted == '<30','readmitted'] = 1;
+# PATCH: switched target to <30-day readmission (original: any readmission)
+
+x_train.loc[x_train.readmitted != '<30', 'readmitted'] = 0
+x_train.loc[x_train.readmitted == '<30', 'readmitted'] = 1
 x_train.readmitted = x_train.readmitted.astype(np.int8)
 
 y_train = x_train.readmitted
