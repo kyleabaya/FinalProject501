@@ -1,0 +1,330 @@
+patient_nbr,missing_a1c,missing_glucose,parsed,raw
+276606,0,1,"{'risk_factors': [{'factor': 'time_in_hospital', 'value': '8', 'modifiable': 'No', 'why_it_matters': 'A length of stay of 8 days indicates a more severe hospital course, which informs follow-up intensity.'}, {'factor': 'num_medications', 'value': '21', 'modifiable': 'Yes', 'why_it_matters': 'Taking 21 medications makes medication management complex at home and increases the risk of confusion.'}, {'factor': 'number_diagnoses', 'value': '9', 'modifiable': 'No', 'why_it_matters': 'A total of 9 diagnoses indicates complex health needs that inform follow-up intensity.'}, {'factor': 'A1Cresult', 'value': '>8', 'modifiable': 'Yes', 'why_it_matters': 'An A1C greater than 8 indicates poor long-term blood sugar control, matching uncertain criteria due to the recorded threshold.'}, {'factor': 'change', 'value': 'Ch', 'modifiable': 'Yes', 'why_it_matters': 'A change in diabetes medication regimen during the stay means the patient is going home on a new regimen, which can be confusing.'}, {'factor': 'num_diabetes_meds', 'value': '2', 'modifiable': 'Yes', 'why_it_matters': 'The patient received 2 diabetes medications during the encounter, contributing to a complex regimen that is hard to manage at home.'}], 'missing_information': [{'field': 'payer_code', 'why_it_matters': 'The insurance status is unknown, which is missing patient information that should be collected.'}, {'field': 'max_glu_serum', 'value': 'Not Measured', 'why_it_matters': 'Max glucose serum was not measured, meaning blood sugar control during the stay is unknown.'}, {'field': 'discharge_group', 'value': 'Unknown', 'why_it_matters': ""Discharge group is unknown, which is missing information regarding the patient's discharge destination.""}, {'field': 'admission_type_group', 'value': 'Unknown', 'why_it_matters': 'Admission type group is unknown, which is missing information about how the patient came into the hospital.'}], 'recommendations': [{'intervention': 'Inpatient Diabetes Education', 'evidence_id': 'E1', 'timing': 'Before discharge', 'evidence_strength': 'Mixed', 'reason': 'The patient has an A1C result >8 and experienced a medication change during the stay, which can be addressed by inpatient diabetes education to teach blood sugar management at home.'}, {'intervention': 'IDMS Co-Management', 'evidence_id': 'E2', 'timing': 'Before discharge', 'evidence_strength': 'Moderate', 'reason': 'The patient has an A1C result >8, indicating that diabetes specialist team adjustment of treatment during the stay can help lower A1C over the following months.'}, {'intervention': 'Pharmacist Coordination', 'evidence_id': 'E5', 'timing': 'Around Discharge', 'evidence_strength': 'Moderate', 'reason': 'The patient is prescribed 21 medications, has a complex diabetes regimen of 2 diabetes medications, and had a medication change during the hospital stay.'}], 'explanation': ""Consider coordinating inpatient diabetes education and IDMS co-management before discharge to help address the patient's elevated A1C greater than 8 and medication regimen changes. Additionally, consider pharmacist coordination around discharge to help manage the complexity of 21 total medications and 2 diabetes medications.""}","{
+  ""risk_factors"": [
+    {
+      ""factor"": ""time_in_hospital"",
+      ""value"": ""8"",
+      ""modifiable"": ""No"",
+      ""why_it_matters"": ""A length of stay of 8 days indicates a more severe hospital course, which informs follow-up intensity.""
+    },
+    {
+      ""factor"": ""num_medications"",
+      ""value"": ""21"",
+      ""modifiable"": ""Yes"",
+      ""why_it_matters"": ""Taking 21 medications makes medication management complex at home and increases the risk of confusion.""
+    },
+    {
+      ""factor"": ""number_diagnoses"",
+      ""value"": ""9"",
+      ""modifiable"": ""No"",
+      ""why_it_matters"": ""A total of 9 diagnoses indicates complex health needs that inform follow-up intensity.""
+    },
+    {
+      ""factor"": ""A1Cresult"",
+      ""value"": "">8"",
+      ""modifiable"": ""Yes"",
+      ""why_it_matters"": ""An A1C greater than 8 indicates poor long-term blood sugar control, matching uncertain criteria due to the recorded threshold.""
+    },
+    {
+      ""factor"": ""change"",
+      ""value"": ""Ch"",
+      ""modifiable"": ""Yes"",
+      ""why_it_matters"": ""A change in diabetes medication regimen during the stay means the patient is going home on a new regimen, which can be confusing.""
+    },
+    {
+      ""factor"": ""num_diabetes_meds"",
+      ""value"": ""2"",
+      ""modifiable"": ""Yes"",
+      ""why_it_matters"": ""The patient received 2 diabetes medications during the encounter, contributing to a complex regimen that is hard to manage at home.""
+    }
+  ],
+  ""missing_information"": [
+    {
+      ""field"": ""payer_code"",
+      ""why_it_matters"": ""The insurance status is unknown, which is missing patient information that should be collected.""
+    },
+    {
+      ""field"": ""max_glu_serum"",
+      ""value"": ""Not Measured"",
+      ""why_it_matters"": ""Max glucose serum was not measured, meaning blood sugar control during the stay is unknown.""
+    },
+    {
+      ""field"": ""discharge_group"",
+      ""value"": ""Unknown"",
+      ""why_it_matters"": ""Discharge group is unknown, which is missing information regarding the patient's discharge destination.""
+    },
+    {
+      ""field"": ""admission_type_group"",
+      ""value"": ""Unknown"",
+      ""why_it_matters"": ""Admission type group is unknown, which is missing information about how the patient came into the hospital.""
+    }
+  ],
+  ""recommendations"": [
+    {
+      ""intervention"": ""Inpatient Diabetes Education"",
+      ""evidence_id"": ""E1"",
+      ""timing"": ""Before discharge"",
+      ""evidence_strength"": ""Mixed"",
+      ""reason"": ""The patient has an A1C result >8 and experienced a medication change during the stay, which can be addressed by inpatient diabetes education to teach blood sugar management at home.""
+    },
+    {
+      ""intervention"": ""IDMS Co-Management"",
+      ""evidence_id"": ""E2"",
+      ""timing"": ""Before discharge"",
+      ""evidence_strength"": ""Moderate"",
+      ""reason"": ""The patient has an A1C result >8, indicating that diabetes specialist team adjustment of treatment during the stay can help lower A1C over the following months.""
+    },
+    {
+      ""intervention"": ""Pharmacist Coordination"",
+      ""evidence_id"": ""E5"",
+      ""timing"": ""Around Discharge"",
+      ""evidence_strength"": ""Moderate"",
+      ""reason"": ""The patient is prescribed 21 medications, has a complex diabetes regimen of 2 diabetes medications, and had a medication change during the hospital stay.""
+    }
+  ],
+  ""explanation"": ""Consider coordinating inpatient diabetes education and IDMS co-management before discharge to help address the patient's elevated A1C greater than 8 and medication regimen changes. Additionally, consider pharmacist coordination around discharge to help manage the complexity of 21 total medications and 2 diabetes medications.""
+}"
+427482,0,1,"{'risk_factors': [{'factor': 'num_medications', 'value': '22', 'modifiable': 'Yes', 'why_it_matters': 'The patient is taking 22 medications, which indicates a complex regimen that can be difficult to manage at home.'}, {'factor': 'A1Cresult', 'value': '>8', 'modifiable': 'Yes', 'why_it_matters': 'An A1C result greater than 8 indicates poor long-term blood sugar control.'}, {'factor': 'insulin', 'value': 'Up', 'modifiable': 'Yes', 'why_it_matters': ""The patient's insulin dose was increased during the hospital stay, making the regimen harder to manage safely at home.""}, {'factor': 'change', 'value': 'Ch', 'modifiable': 'Yes', 'why_it_matters': ""The patient's diabetes medications were changed during the hospital stay, which can lead to confusion upon discharge.""}, {'factor': 'num_diabetes_meds', 'value': '2', 'modifiable': 'Yes', 'why_it_matters': 'The patient received 2 diabetes medications, contributing to regimen complexity.'}], 'missing_information': [{'field': 'payer_code', 'why_it_matters': 'The insurance status is recorded as Unknown and should be collected for administrative records.'}, {'field': 'max_glu_serum', 'why_it_matters': 'Maximum glucose serum was Not Measured, leaving inpatient blood sugar control during the stay unknown.'}, {'field': 'discharge_group', 'why_it_matters': 'Discharge destination is recorded as Unknown, which is necessary to plan appropriate post-discharge care.'}, {'field': 'admission_type_group', 'why_it_matters': 'Admission type is recorded as Unknown, missing context on how the patient entered the hospital.'}], 'recommendations': [{'intervention': 'Inpatient Diabetes Education', 'evidence_id': 'E1', 'timing': 'Before discharge', 'evidence_strength': 'Mixed', 'reason': ""Consider inpatient diabetes education before discharge because the patient's A1C is >8, insulin dose went up, and diabetes medications were changed during the stay.""}, {'intervention': 'IDMS Co-Management', 'evidence_id': 'E2', 'timing': 'Before discharge', 'evidence_strength': 'Moderate', 'reason': ""Consider IDMS co-management before discharge to address the patient's elevated A1C greater than 8.""}, {'intervention': 'Pharmacist Coordination', 'evidence_id': 'E5', 'timing': 'Around Discharge', 'evidence_strength': 'Moderate', 'reason': 'Consider pharmacist coordination around discharge because the patient is taking 22 total medications, their insulin dose was increased, and their diabetes medications were changed.'}], 'explanation': ""Consider inpatient diabetes education and IDMS co-management before discharge to help address the patient's elevated A1C of >8, insulin dose increase, and medication changes. Additionally, consider pharmacist coordination around discharge to review and simplify the patient's complex regimen of 22 total medications. Note that payer_code, max_glu_serum, discharge_group, and admission_type_group are currently missing and should be collected.""}","{
+  ""risk_factors"": [
+    {
+      ""factor"": ""num_medications"",
+      ""value"": ""22"",
+      ""modifiable"": ""Yes"",
+      ""why_it_matters"": ""The patient is taking 22 medications, which indicates a complex regimen that can be difficult to manage at home.""
+    },
+    {
+      ""factor"": ""A1Cresult"",
+      ""value"": "">8"",
+      ""modifiable"": ""Yes"",
+      ""why_it_matters"": ""An A1C result greater than 8 indicates poor long-term blood sugar control.""
+    },
+    {
+      ""factor"": ""insulin"",
+      ""value"": ""Up"",
+      ""modifiable"": ""Yes"",
+      ""why_it_matters"": ""The patient's insulin dose was increased during the hospital stay, making the regimen harder to manage safely at home.""
+    },
+    {
+      ""factor"": ""change"",
+      ""value"": ""Ch"",
+      ""modifiable"": ""Yes"",
+      ""why_it_matters"": ""The patient's diabetes medications were changed during the hospital stay, which can lead to confusion upon discharge.""
+    },
+    {
+      ""factor"": ""num_diabetes_meds"",
+      ""value"": ""2"",
+      ""modifiable"": ""Yes"",
+      ""why_it_matters"": ""The patient received 2 diabetes medications, contributing to regimen complexity.""
+    }
+  ],
+  ""missing_information"": [
+    {
+      ""field"": ""payer_code"",
+      ""why_it_matters"": ""The insurance status is recorded as Unknown and should be collected for administrative records.""
+    },
+    {
+      ""field"": ""max_glu_serum"",
+      ""why_it_matters"": ""Maximum glucose serum was Not Measured, leaving inpatient blood sugar control during the stay unknown.""
+    },
+    {
+      ""field"": ""discharge_group"",
+      ""why_it_matters"": ""Discharge destination is recorded as Unknown, which is necessary to plan appropriate post-discharge care.""
+    },
+    {
+      ""field"": ""admission_type_group"",
+      ""why_it_matters"": ""Admission type is recorded as Unknown, missing context on how the patient entered the hospital.""
+    }
+  ],
+  ""recommendations"": [
+    {
+      ""intervention"": ""Inpatient Diabetes Education"",
+      ""evidence_id"": ""E1"",
+      ""timing"": ""Before discharge"",
+      ""evidence_strength"": ""Mixed"",
+      ""reason"": ""Consider inpatient diabetes education before discharge because the patient's A1C is >8, insulin dose went up, and diabetes medications were changed during the stay.""
+    },
+    {
+      ""intervention"": ""IDMS Co-Management"",
+      ""evidence_id"": ""E2"",
+      ""timing"": ""Before discharge"",
+      ""evidence_strength"": ""Moderate"",
+      ""reason"": ""Consider IDMS co-management before discharge to address the patient's elevated A1C greater than 8.""
+    },
+    {
+      ""intervention"": ""Pharmacist Coordination"",
+      ""evidence_id"": ""E5"",
+      ""timing"": ""Around Discharge"",
+      ""evidence_strength"": ""Moderate"",
+      ""reason"": ""Consider pharmacist coordination around discharge because the patient is taking 22 total medications, their insulin dose was increased, and their diabetes medications were changed.""
+    }
+  ],
+  ""explanation"": ""Consider inpatient diabetes education and IDMS co-management before discharge to help address the patient's elevated A1C of >8, insulin dose increase, and medication changes. Additionally, consider pharmacist coordination around discharge to review and simplify the patient's complex regimen of 22 total medications. Note that payer_code, max_glu_serum, discharge_group, and admission_type_group are currently missing and should be collected.""
+}"
+81353088,1,1,"{'risk_factors': [{'factor': 'num_medications', 'value': '15', 'modifiable': 'Yes', 'why_it_matters': 'The patient is taking 15 medications, which is a high number that can be hard to manage at home.'}, {'factor': 'number_inpatient', 'value': '3', 'modifiable': 'No', 'why_it_matters': 'The patient had 3 inpatient visits in the past year, reflecting a higher readmission risk.'}, {'factor': 'insulin', 'value': 'Up', 'modifiable': 'Yes', 'why_it_matters': ""The patient's insulin dose went up during the stay, which is hard to manage at home.""}, {'factor': 'change', 'value': 'Ch', 'modifiable': 'Yes', 'why_it_matters': ""The patient's diabetes medication regimen was changed during the stay, making it potentially confusing.""}, {'factor': 'num_diabetes_meds', 'value': '2', 'modifiable': 'Yes', 'why_it_matters': 'The patient received 2 diabetes medications, indicating a regimen that a pharmacist can review and simplify.'}], 'missing_information': [{'field': 'payer_code', 'why_it_matters': 'Payer code is recorded as Unknown, which is missing patient info that should be collected.'}, {'field': 'med_specialty_group', 'why_it_matters': 'Medical specialty group is recorded as Unknown, which is missing patient info that should be collected.'}, {'field': 'max_glu_serum', 'why_it_matters': 'Max glucose serum is Not Measured, meaning blood sugar control during the stay is unknown.'}, {'field': 'A1Cresult', 'why_it_matters': 'A1C result is Not Measured, meaning the match to any A1C-based study criteria is uncertain.'}], 'recommendations': [{'intervention': 'Pharmacist Coordination', 'evidence_id': 'E5', 'timing': 'Around Discharge', 'evidence_strength': 'Moderate', 'reason': 'Consider Pharmacist Coordination for this patient because the patient is on 15 medications, insulin dose went up, diabetes medications changed, and they have 2 diabetes drugs.'}, {'intervention': 'Inpatient Diabetes Education', 'evidence_id': 'E1', 'timing': 'Before discharge', 'evidence_strength': 'Mixed', 'reason': ""Consider Inpatient Diabetes Education because the patient's insulin dose went up and their diabetes medication regimen changed during the hospital stay.""}], 'explanation': ""Consider Pharmacist Coordination to help manage the patient's 15 total medications, insulin dose increase, and regimen changes before they go home. Consider Inpatient Diabetes Education since the patient's insulin dose went up and their diabetes medications were adjusted during their hospital stay. Note that several fields including payer code, medical specialty group, max glucose serum, and A1C result are missing or not measured and should be collected.""}","{
+  ""risk_factors"": [
+    {
+      ""factor"": ""num_medications"",
+      ""value"": ""15"",
+      ""modifiable"": ""Yes"",
+      ""why_it_matters"": ""The patient is taking 15 medications, which is a high number that can be hard to manage at home.""
+    },
+    {
+      ""factor"": ""number_inpatient"",
+      ""value"": ""3"",
+      ""modifiable"": ""No"",
+      ""why_it_matters"": ""The patient had 3 inpatient visits in the past year, reflecting a higher readmission risk.""
+    },
+    {
+      ""factor"": ""insulin"",
+      ""value"": ""Up"",
+      ""modifiable"": ""Yes"",
+      ""why_it_matters"": ""The patient's insulin dose went up during the stay, which is hard to manage at home.""
+    },
+    {
+      ""factor"": ""change"",
+      ""value"": ""Ch"",
+      ""modifiable"": ""Yes"",
+      ""why_it_matters"": ""The patient's diabetes medication regimen was changed during the stay, making it potentially confusing.""
+    },
+    {
+      ""factor"": ""num_diabetes_meds"",
+      ""value"": ""2"",
+      ""modifiable"": ""Yes"",
+      ""why_it_matters"": ""The patient received 2 diabetes medications, indicating a regimen that a pharmacist can review and simplify.""
+    }
+  ],
+  ""missing_information"": [
+    {
+      ""field"": ""payer_code"",
+      ""why_it_matters"": ""Payer code is recorded as Unknown, which is missing patient info that should be collected.""
+    },
+    {
+      ""field"": ""med_specialty_group"",
+      ""why_it_matters"": ""Medical specialty group is recorded as Unknown, which is missing patient info that should be collected.""
+    },
+    {
+      ""field"": ""max_glu_serum"",
+      ""why_it_matters"": ""Max glucose serum is Not Measured, meaning blood sugar control during the stay is unknown.""
+    },
+    {
+      ""field"": ""A1Cresult"",
+      ""why_it_matters"": ""A1C result is Not Measured, meaning the match to any A1C-based study criteria is uncertain.""
+    }
+  ],
+  ""recommendations"": [
+    {
+      ""intervention"": ""Pharmacist Coordination"",
+      ""evidence_id"": ""E5"",
+      ""timing"": ""Around Discharge"",
+      ""evidence_strength"": ""Moderate"",
+      ""reason"": ""Consider Pharmacist Coordination for this patient because the patient is on 15 medications, insulin dose went up, diabetes medications changed, and they have 2 diabetes drugs.""
+    },
+    {
+      ""intervention"": ""Inpatient Diabetes Education"",
+      ""evidence_id"": ""E1"",
+      ""timing"": ""Before discharge"",
+      ""evidence_strength"": ""Mixed"",
+      ""reason"": ""Consider Inpatient Diabetes Education because the patient's insulin dose went up and their diabetes medication regimen changed during the hospital stay.""
+    }
+  ],
+  ""explanation"": ""Consider Pharmacist Coordination to help manage the patient's 15 total medications, insulin dose increase, and regimen changes before they go home. Consider Inpatient Diabetes Education since the patient's insulin dose went up and their diabetes medications were adjusted during their hospital stay. Note that several fields including payer code, medical specialty group, max glucose serum, and A1C result are missing or not measured and should be collected.""
+}"
+30800925,1,1,"{'risk_factors': [{'factor': 'number_inpatient', 'value': '5', 'modifiable': 'No', 'why_it_matters': 'The patient has 5 inpatient visits in the past year, which reflects a very high readmission risk.'}, {'factor': 'admission_type_group', 'value': 'Emergency', 'modifiable': 'No', 'why_it_matters': 'The patient was admitted through the emergency department, indicating a higher illness severity and follow-up intensity need.'}], 'missing_information': [{'field': 'payer_code', 'why_it_matters': 'Insurance information is recorded as Unknown, which is missing information that should be collected.'}, {'field': 'med_specialty_group', 'why_it_matters': 'Admitting medical specialty is recorded as Unknown, which is missing information that should be collected.'}, {'field': 'max_glu_serum', 'why_it_matters': 'Blood glucose serum was not measured, leaving blood sugar control during the stay unknown.'}, {'field': 'A1Cresult', 'why_it_matters': 'A1C result was not measured, so blood sugar control over time is unknown.'}], 'recommendations': [{'intervention': 'Multidisciplinary Outpatient Diabetes Clinic', 'evidence_id': 'E3', 'timing': 'After discharge', 'evidence_strength': 'Strong', 'reason': 'Consider referring this high-risk patient with multiple prior inpatient admissions to a multidisciplinary outpatient diabetes clinic after discharge to help reduce readmission risk.'}], 'explanation': 'Consider referring this patient with a history of 5 prior inpatient admissions to a multidisciplinary outpatient diabetes clinic after discharge. Please also note that payer code, medical specialty group, maximum glucose serum, and A1C result are currently recorded as unknown or not measured, and we recommend collecting this missing information.'}","{
+  ""risk_factors"": [
+    {
+      ""factor"": ""number_inpatient"",
+      ""value"": ""5"",
+      ""modifiable"": ""No"",
+      ""why_it_matters"": ""The patient has 5 inpatient visits in the past year, which reflects a very high readmission risk.""
+    },
+    {
+      ""factor"": ""admission_type_group"",
+      ""value"": ""Emergency"",
+      ""modifiable"": ""No"",
+      ""why_it_matters"": ""The patient was admitted through the emergency department, indicating a higher illness severity and follow-up intensity need.""
+    }
+  ],
+  ""missing_information"": [
+    {
+      ""field"": ""payer_code"",
+      ""why_it_matters"": ""Insurance information is recorded as Unknown, which is missing information that should be collected.""
+    },
+    {
+      ""field"": ""med_specialty_group"",
+      ""why_it_matters"": ""Admitting medical specialty is recorded as Unknown, which is missing information that should be collected.""
+    },
+    {
+      ""field"": ""max_glu_serum"",
+      ""why_it_matters"": ""Blood glucose serum was not measured, leaving blood sugar control during the stay unknown.""
+    },
+    {
+      ""field"": ""A1Cresult"",
+      ""why_it_matters"": ""A1C result was not measured, so blood sugar control over time is unknown.""
+    }
+  ],
+  ""recommendations"": [
+    {
+      ""intervention"": ""Multidisciplinary Outpatient Diabetes Clinic"",
+      ""evidence_id"": ""E3"",
+      ""timing"": ""After discharge"",
+      ""evidence_strength"": ""Strong"",
+      ""reason"": ""Consider referring this high-risk patient with multiple prior inpatient admissions to a multidisciplinary outpatient diabetes clinic after discharge to help reduce readmission risk.""
+    }
+  ],
+  ""explanation"": ""Consider referring this patient with a history of 5 prior inpatient admissions to a multidisciplinary outpatient diabetes clinic after discharge. Please also note that payer code, medical specialty group, maximum glucose serum, and A1C result are currently recorded as unknown or not measured, and we recommend collecting this missing information.""
+}"
+80499960,0,0,"{'risk_factors': [{'factor': 'max_glu_serum', 'value': '>200', 'modifiable': 'Yes', 'why_it_matters': ""The patient's maximum blood glucose was recorded as >200, indicating hyperglycemia and a modifiable target for blood sugar control.""}, {'factor': 'admission_source_group', 'value': 'Emergency Room', 'modifiable': 'No', 'why_it_matters': 'The patient was admitted through the emergency room, which informs follow-up intensity.'}, {'factor': 'discharge_group', 'value': 'Nursing Facility', 'modifiable': 'No', 'why_it_matters': 'The patient is being discharged to a nursing facility, which informs which follow-ups are appropriate.'}], 'missing_information': [{'field': 'payer_code', 'why_it_matters': 'Payer code is listed as Unknown, which is missing patient information.'}, {'field': 'med_specialty_group', 'value': 'Unknown', 'why_it_matters': 'Medical specialty group is listed as Unknown, representing missing information.'}, {'field': 'admission_type_group', 'value': 'Unknown', 'why_it_matters': 'Admission type group is listed as Unknown, representing missing information.'}], 'recommendations': [{'intervention': 'Inpatient Diabetes Education', 'evidence_id': 'E1', 'timing': 'Before discharge', 'evidence_strength': 'Mixed', 'reason': ""Consider inpatient diabetes education before discharge to help manage blood glucose levels, given the patient's maximum glucose reading of >200.""}, {'intervention': 'IDMS Co-Management', 'evidence_id': 'E2', 'timing': 'Before discharge', 'evidence_strength': 'Moderate', 'reason': 'Consider IDMS co-management before discharge to address elevated blood glucose control (max glucose >200).'}], 'explanation': ""Consider inpatient diabetes education and IDMS co-management prior to discharge to address the patient's elevated maximum blood glucose level (>200). Note that several fields including payer_code, med_specialty_group, and admission_type_group are currently recorded as unknown and should be reviewed.""}","{
+  ""risk_factors"": [
+    {
+      ""factor"": ""max_glu_serum"",
+      ""value"": "">200"",
+      ""modifiable"": ""Yes"",
+      ""why_it_matters"": ""The patient's maximum blood glucose was recorded as >200, indicating hyperglycemia and a modifiable target for blood sugar control.""
+    },
+    {
+      ""factor"": ""admission_source_group"",
+      ""value"": ""Emergency Room"",
+      ""modifiable"": ""No"",
+      ""why_it_matters"": ""The patient was admitted through the emergency room, which informs follow-up intensity.""
+    },
+    {
+      ""factor"": ""discharge_group"",
+      ""value"": ""Nursing Facility"",
+      ""modifiable"": ""No"",
+      ""why_it_matters"": ""The patient is being discharged to a nursing facility, which informs which follow-ups are appropriate.""
+    }
+  ],
+  ""missing_information"": [
+    {
+      ""field"": ""payer_code"",
+      ""why_it_matters"": ""Payer code is listed as Unknown, which is missing patient information.""
+    },
+    {
+      ""field"": ""med_specialty_group"",
+      ""value"": ""Unknown"",
+      ""why_it_matters"": ""Medical specialty group is listed as Unknown, representing missing information.""
+    },
+    {
+      ""field"": ""admission_type_group"",
+      ""value"": ""Unknown"",
+      ""why_it_matters"": ""Admission type group is listed as Unknown, representing missing information.""
+    }
+  ],
+  ""recommendations"": [
+    {
+      ""intervention"": ""Inpatient Diabetes Education"",
+      ""evidence_id"": ""E1"",
+      ""timing"": ""Before discharge"",
+      ""evidence_strength"": ""Mixed"",
+      ""reason"": ""Consider inpatient diabetes education before discharge to help manage blood glucose levels, given the patient's maximum glucose reading of >200.""
+    },
+    {
+      ""intervention"": ""IDMS Co-Management"",
+      ""evidence_id"": ""E2"",
+      ""timing"": ""Before discharge"",
+      ""evidence_strength"": ""Moderate"",
+      ""reason"": ""Consider IDMS co-management before discharge to address elevated blood glucose control (max glucose >200).""
+    }
+  ],
+  ""explanation"": ""Consider inpatient diabetes education and IDMS co-management prior to discharge to address the patient's elevated maximum blood glucose level (>200). Note that several fields including payer_code, med_specialty_group, and admission_type_group are currently recorded as unknown and should be reviewed.""
+}"
