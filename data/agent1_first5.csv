@@ -1,0 +1,149 @@
+patient_nbr,missing_a1c,missing_glucose,parsed,raw
+42519267,1,1,"{'risk_factors': [{'factor': 'change', 'value': 'Ch', 'modifiable': 'Yes', 'why_it_matters': 'Changes to diabetes medication regimens during the hospital stay can create confusion and difficulty managing medications at home.'}, {'factor': 'num_diabetes_meds', 'value': '2', 'modifiable': 'Yes', 'why_it_matters': 'Managing multiple diabetes medications increases regimen complexity post-discharge.'}, {'factor': 'insulin', 'value': 'Steady', 'modifiable': 'Yes', 'why_it_matters': 'Insulin therapy requires careful patient management and ongoing support at home.'}], 'missing_information': [{'field': 'max_glu_serum', 'why_it_matters': 'Blood sugar control during the hospital stay is unknown since maximum glucose serum was not measured.'}, {'field': 'A1Cresult', 'why_it_matters': 'Glycemic control is unknown because the A1C result was not measured.'}], 'recommendations': [{'intervention': 'Pharmacist Coordination', 'evidence_id': 'E5', 'timing': 'Around Discharge', 'evidence_strength': 'Moderate', 'reason': 'The patient experienced medication regimen changes and is taking multiple diabetes medications including insulin, which can benefit from professional review and reconciliation.'}, {'intervention': 'Inpatient Diabetes Education', 'evidence_id': 'E1', 'timing': 'Before discharge', 'evidence_strength': 'Mixed', 'reason': 'The patient is on insulin with recent medication changes and could benefit from education on managing their regimen safely at home.'}, {'intervention': 'Multidisciplinary Outpatient Diabetes Clinic', 'evidence_id': 'E3', 'timing': 'After discharge', 'evidence_strength': 'Strong', 'reason': 'Structured outpatient follow-up can help manage complex diabetes care post-discharge and reduce readmission risk.'}], 'explanation': ""Consider coordinating a pharmacist review to help simplify the patient's medication regimen following recent changes. Inpatient diabetes education should also be considered to support the patient with ongoing insulin management before discharge. Additionally, setting up multidisciplinary outpatient diabetes follow-up can help ensure proper disease management after leaving the hospital.""}","{
+  ""risk_factors"": [
+    {""factor"": ""change"", ""value"": ""Ch"", ""modifiable"": ""Yes"", ""why_it_matters"": ""Changes to diabetes medication regimens during the hospital stay can create confusion and difficulty managing medications at home.""},
+    {""factor"": ""num_diabetes_meds"", ""value"": ""2"", ""modifiable"": ""Yes"", ""why_it_matters"": ""Managing multiple diabetes medications increases regimen complexity post-discharge.""},
+    {""factor"": ""insulin"", ""value"": ""Steady"", ""modifiable"": ""Yes"", ""why_it_matters"": ""Insulin therapy requires careful patient management and ongoing support at home.""}
+  ],
+  ""missing_information"": [
+    {""field"": ""max_glu_serum"", ""why_it_matters"": ""Blood sugar control during the hospital stay is unknown since maximum glucose serum was not measured.""},
+    {""field"": ""A1Cresult"", ""why_it_matters"": ""Glycemic control is unknown because the A1C result was not measured.""}
+  ],
+  ""recommendations"": [
+    {""intervention"": ""Pharmacist Coordination"", ""evidence_id"": ""E5"", ""timing"": ""Around Discharge"", ""evidence_strength"": ""Moderate"", ""reason"": ""The patient experienced medication regimen changes and is taking multiple diabetes medications including insulin, which can benefit from professional review and reconciliation.""},
+    {""intervention"": ""Inpatient Diabetes Education"", ""evidence_id"": ""E1"", ""timing"": ""Before discharge"", ""evidence_strength"": ""Mixed"", ""reason"": ""The patient is on insulin with recent medication changes and could benefit from education on managing their regimen safely at home.""},
+    {""intervention"": ""Multidisciplinary Outpatient Diabetes Clinic"", ""evidence_id"": ""E3"", ""timing"": ""After discharge"", ""evidence_strength"": ""Strong"", ""reason"": ""Structured outpatient follow-up can help manage complex diabetes care post-discharge and reduce readmission risk.""}
+  ],
+  ""explanation"": ""Consider coordinating a pharmacist review to help simplify the patient's medication regimen following recent changes. Inpatient diabetes education should also be considered to support the patient with ongoing insulin management before discharge. Additionally, setting up multidisciplinary outpatient diabetes follow-up can help ensure proper disease management after leaving the hospital.""
+}"
+86047875,1,1,"{'risk_factors': [{'factor': 'number_inpatient', 'value': '1', 'modifiable': 'No', 'why_it_matters': 'Prior inpatient visits reflect a higher readmission risk.'}, {'factor': 'number_outpatient', 'value': '2', 'modifiable': 'No', 'why_it_matters': 'Prior outpatient visits indicate ongoing healthcare utilization and chronic disease burden.'}, {'factor': 'num_medications', 'value': '13', 'modifiable': 'Yes', 'why_it_matters': 'Taking multiple medications can be hard to manage at home and increases readmission risk.'}], 'missing_information': [{'field': 'max_glu_serum', 'why_it_matters': 'Blood sugar control during the stay is unknown because it was not measured.'}, {'field': 'A1Cresult', 'why_it_matters': 'Long-term blood sugar control is unknown because it was not measured.'}, {'field': 'payer_code', 'why_it_matters': 'Insurance information is recorded as unknown.'}, {'field': 'med_specialty_group', 'why_it_matters': 'Admitting medical specialty department is recorded as unknown.'}], 'recommendations': [{'intervention': 'Pharmacist Coordination', 'evidence_id': 'E5', 'timing': 'Around Discharge', 'evidence_strength': 'Moderate', 'reason': 'Consider Pharmacist Coordination to help the patient manage their multiple medications safely upon discharge.'}, {'intervention': 'Multidisciplinary Outpatient Diabetes Clinic', 'evidence_id': 'E3', 'timing': 'After discharge', 'evidence_strength': 'Strong', 'reason': ""Consider referral to a multidisciplinary outpatient diabetes clinic to support ongoing chronic disease management given the patient's history of inpatient and outpatient visits.""}], 'explanation': 'Consider Pharmacist Coordination around discharge to help this patient manage their multiple medications safely. Consider referring the patient to a multidisciplinary outpatient diabetes clinic after discharge to support ongoing care, noting that blood sugar metrics like A1C and max glucose serum were not measured during the hospital stay.'}","{
+  ""risk_factors"": [
+    {""factor"": ""number_inpatient"", ""value"": ""1"", ""modifiable"": ""No"", ""why_it_matters"": ""Prior inpatient visits reflect a higher readmission risk.""},
+    {""factor"": ""number_outpatient"", ""value"": ""2"", ""modifiable"": ""No"", ""why_it_matters"": ""Prior outpatient visits indicate ongoing healthcare utilization and chronic disease burden.""},
+    {""factor"": ""num_medications"", ""value"": ""13"", ""modifiable"": ""Yes"", ""why_it_matters"": ""Taking multiple medications can be hard to manage at home and increases readmission risk.""}
+  ],
+  ""missing_information"": [
+    {""field"": ""max_glu_serum"", ""why_it_matters"": ""Blood sugar control during the stay is unknown because it was not measured.""},
+    {""field"": ""A1Cresult"", ""why_it_matters"": ""Long-term blood sugar control is unknown because it was not measured.""},
+    {""field"": ""payer_code"", ""why_it_matters"": ""Insurance information is recorded as unknown.""},
+    {""field"": ""med_specialty_group"", ""why_it_matters"": ""Admitting medical specialty department is recorded as unknown.""}
+  ],
+  ""recommendations"": [
+    {""intervention"": ""Pharmacist Coordination"", ""evidence_id"": ""E5"", ""timing"": ""Around Discharge"", ""evidence_strength"": ""Moderate"", ""reason"": ""Consider Pharmacist Coordination to help the patient manage their multiple medications safely upon discharge.""},
+    {""intervention"": ""Multidisciplinary Outpatient Diabetes Clinic"", ""evidence_id"": ""E3"", ""timing"": ""After discharge"", ""evidence_strength"": ""Strong"", ""reason"": ""Consider referral to a multidisciplinary outpatient diabetes clinic to support ongoing chronic disease management given the patient's history of inpatient and outpatient visits.""}
+  ],
+  ""explanation"": ""Consider Pharmacist Coordination around discharge to help this patient manage their multiple medications safely. Consider referring the patient to a multidisciplinary outpatient diabetes clinic after discharge to support ongoing care, noting that blood sugar metrics like A1C and max glucose serum were not measured during the hospital stay.""
+}"
+86328819,1,1,"{'risk_factors': [{'factor': 'time_in_hospital', 'value': '12', 'modifiable': 'No', 'why_it_matters': 'A long hospital stay of 12 days indicates high illness severity and informs follow-up intensity.'}, {'factor': 'num_lab_procedures', 'value': '75', 'modifiable': 'No', 'why_it_matters': 'A high number of lab procedures reflects greater illness severity during the hospital stay.'}, {'factor': 'number_diagnoses', 'value': '9', 'modifiable': 'No', 'why_it_matters': 'A high number of diagnoses indicates complex health needs and informs follow-up intensity.'}, {'factor': 'insulin', 'value': 'Up', 'modifiable': 'Yes', 'why_it_matters': 'Insulin doses were increased during the stay, making medication management at home more difficult.'}, {'factor': 'change', 'value': 'Ch', 'modifiable': 'Yes', 'why_it_matters': 'Diabetes medications were changed during the hospital stay, which can be confusing for the patient upon discharge.'}], 'missing_information': [{'field': 'max_glu_serum', 'why_it_matters': 'Blood sugar control during the stay is unknown because maximum glucose serum was not measured.'}, {'field': 'A1Cresult', 'why_it_matters': 'Long-term blood sugar control is unknown because A1C was not measured.'}], 'recommendations': [{'intervention': 'Pharmacist Coordination', 'evidence_id': 'E5', 'timing': 'Around Discharge', 'evidence_strength': 'Moderate', 'reason': 'The patient experienced changes to their diabetes medication and an increase in their insulin regimen, benefiting from medication review and simplification.'}, {'intervention': 'Inpatient Diabetes Education', 'evidence_id': 'E1', 'timing': 'Before discharge', 'evidence_strength': 'Mixed', 'reason': ""The patient's insulin dose was increased and diabetes medications were changed, so education on home diabetes management is warranted.""}, {'intervention': 'Multidisciplinary Outpatient Diabetes Clinic', 'evidence_id': 'E3', 'timing': 'After discharge', 'evidence_strength': 'Strong', 'reason': 'Given the prolonged hospital stay, complex medication changes, and discharge to a nursing facility, outpatient multidisciplinary support can help mitigate readmission risk.'}], 'explanation': 'Consider coordinating a pharmacist review for this patient because their diabetes medications and insulin regimen were modified during a lengthy 12-day hospital stay. Inpatient diabetes education and outpatient multidisciplinary follow-up should also be considered to help manage their complex medication regimen safely after discharge. Note that blood sugar control is currently uncertain as max_glu_serum and A1Cresult were not measured, so collecting this missing laboratory information is recommended.'}","{
+  ""risk_factors"": [
+    {
+      ""factor"": ""time_in_hospital"",
+      ""value"": ""12"",
+      ""modifiable"": ""No"",
+      ""why_it_matters"": ""A long hospital stay of 12 days indicates high illness severity and informs follow-up intensity.""
+    },
+    {
+      ""factor"": ""num_lab_procedures"",
+      ""value"": ""75"",
+      ""modifiable"": ""No"",
+      ""why_it_matters"": ""A high number of lab procedures reflects greater illness severity during the hospital stay.""
+    },
+    {
+      ""factor"": ""number_diagnoses"",
+      ""value"": ""9"",
+      ""modifiable"": ""No"",
+      ""why_it_matters"": ""A high number of diagnoses indicates complex health needs and informs follow-up intensity.""
+    },
+    {
+      ""factor"": ""insulin"",
+      ""value"": ""Up"",
+      ""modifiable"": ""Yes"",
+      ""why_it_matters"": ""Insulin doses were increased during the stay, making medication management at home more difficult.""
+    },
+    {
+      ""factor"": ""change"",
+      ""value"": ""Ch"",
+      ""modifiable"": ""Yes"",
+      ""why_it_matters"": ""Diabetes medications were changed during the hospital stay, which can be confusing for the patient upon discharge.""
+    }
+  ],
+  ""missing_information"": [
+    {
+      ""field"": ""max_glu_serum"",
+      ""why_it_matters"": ""Blood sugar control during the stay is unknown because maximum glucose serum was not measured.""
+    },
+    {
+      ""field"": ""A1Cresult"",
+      ""why_it_matters"": ""Long-term blood sugar control is unknown because A1C was not measured.""
+    }
+  ],
+  ""recommendations"": [
+    {
+      ""intervention"": ""Pharmacist Coordination"",
+      ""evidence_id"": ""E5"",
+      ""timing"": ""Around Discharge"",
+      ""evidence_strength"": ""Moderate"",
+      ""reason"": ""The patient experienced changes to their diabetes medication and an increase in their insulin regimen, benefiting from medication review and simplification.""
+    },
+    {
+      ""intervention"": ""Inpatient Diabetes Education"",
+      ""evidence_id"": ""E1"",
+      ""timing"": ""Before discharge"",
+      ""evidence_strength"": ""Mixed"",
+      ""reason"": ""The patient's insulin dose was increased and diabetes medications were changed, so education on home diabetes management is warranted.""
+    },
+    {
+      ""intervention"": ""Multidisciplinary Outpatient Diabetes Clinic"",
+      ""evidence_id"": ""E3"",
+      ""timing"": ""After discharge"",
+      ""evidence_strength"": ""Strong"",
+      ""reason"": ""Given the prolonged hospital stay, complex medication changes, and discharge to a nursing facility, outpatient multidisciplinary support can help mitigate readmission risk.""
+    }
+  ],
+  ""explanation"": ""Consider coordinating a pharmacist review for this patient because their diabetes medications and insulin regimen were modified during a lengthy 12-day hospital stay. Inpatient diabetes education and outpatient multidisciplinary follow-up should also be considered to help manage their complex medication regimen safely after discharge. Note that blood sugar control is currently uncertain as max_glu_serum and A1Cresult were not measured, so collecting this missing laboratory information is recommended.""
+}"
+107389323,1,1,"{'risk_factors': [{'factor': 'num_medications', 'value': '23', 'modifiable': 'Yes', 'why_it_matters': 'Taking a high number of medications can be hard to manage at home.'}, {'factor': 'time_in_hospital', 'value': '5', 'modifiable': 'No', 'why_it_matters': 'Indicates illness severity and helps inform follow-up intensity.'}, {'factor': 'number_diagnoses', 'value': '9', 'modifiable': 'No', 'why_it_matters': 'A higher number of diagnoses reflects more complex health needs and informs follow-up intensity.'}], 'missing_information': [{'field': 'max_glu_serum', 'why_it_matters': 'Blood sugar control during the stay is unknown because it was not measured.'}, {'field': 'A1Cresult', 'why_it_matters': 'Long-term blood sugar control is unknown because it was not measured.'}], 'recommendations': [{'intervention': 'Pharmacist Coordination', 'evidence_id': 'E5', 'timing': 'Around Discharge', 'evidence_strength': 'Moderate', 'reason': ""Consider Pharmacist Coordination to help manage the patient's high medication count of 23.""}, {'intervention': 'Multidisciplinary Outpatient Diabetes Clinic', 'evidence_id': 'E3', 'timing': 'After discharge', 'evidence_strength': 'Strong', 'reason': 'Consider a multidisciplinary outpatient diabetes clinic to support ongoing management given the complex health needs and unmeasured glycemic control.'}], 'explanation': 'Consider Pharmacist Coordination to help this patient manage their high count of 23 medications upon discharge. Consider referring the patient to a multidisciplinary outpatient diabetes clinic to support ongoing care, as their glycemic control status remains unmeasured.'}","{
+  ""risk_factors"": [
+    {""factor"": ""num_medications"", ""value"": ""23"", ""modifiable"": ""Yes"", ""why_it_matters"": ""Taking a high number of medications can be hard to manage at home.""},
+    {""factor"": ""time_in_hospital"", ""value"": ""5"", ""modifiable"": ""No"", ""why_it_matters"": ""Indicates illness severity and helps inform follow-up intensity.""},
+    {""factor"": ""number_diagnoses"", ""value"": ""9"", ""modifiable"": ""No"", ""why_it_matters"": ""A higher number of diagnoses reflects more complex health needs and informs follow-up intensity.""}
+  ],
+  ""missing_information"": [
+    {""field"": ""max_glu_serum"", ""why_it_matters"": ""Blood sugar control during the stay is unknown because it was not measured.""},
+    {""field"": ""A1Cresult"", ""why_it_matters"": ""Long-term blood sugar control is unknown because it was not measured.""}
+  ],
+  ""recommendations"": [
+    {
+      ""intervention"": ""Pharmacist Coordination"",
+      ""evidence_id"": ""E5"",
+      ""timing"": ""Around Discharge"",
+      ""evidence_strength"": ""Moderate"",
+      ""reason"": ""Consider Pharmacist Coordination to help manage the patient's high medication count of 23.""
+    },
+    {
+      ""intervention"": ""Multidisciplinary Outpatient Diabetes Clinic"",
+      ""evidence_id"": ""E3"",
+      ""timing"": ""After discharge"",
+      ""evidence_strength"": ""Strong"",
+      ""reason"": ""Consider a multidisciplinary outpatient diabetes clinic to support ongoing management given the complex health needs and unmeasured glycemic control.""
+    }
+  ],
+  ""explanation"": ""Consider Pharmacist Coordination to help this patient manage their high count of 23 medications upon discharge. Consider referring the patient to a multidisciplinary outpatient diabetes clinic to support ongoing care, as their glycemic control status remains unmeasured.""
+}"
+21239181,1,1,"{'risk_factors': [{'factor': 'num_medications', 'value': '11', 'modifiable': 'Yes', 'why_it_matters': 'Taking multiple medications can be difficult for patients to manage at home.'}, {'factor': 'insulin', 'value': 'Steady', 'modifiable': 'Yes', 'why_it_matters': 'Insulin regimens are complex and hard to manage post-discharge.'}, {'factor': 'change', 'value': 'Ch', 'modifiable': 'Yes', 'why_it_matters': 'A recent change in diabetes medications or dosing can cause confusion for the patient at home.'}, {'factor': 'num_diabetes_meds', 'value': '3', 'modifiable': 'Yes', 'why_it_matters': 'A complex regimen of multiple diabetes drugs increases the risk of medication errors and difficulty with self-management.'}], 'missing_information': [{'field': 'max_glu_serum', 'why_it_matters': 'Blood sugar control during the stay is unknown because maximum blood glucose serum was not measured.'}, {'field': 'A1Cresult', 'why_it_matters': 'Long-term blood sugar control is unknown because A1C was not measured.'}], 'recommendations': [{'intervention': 'Pharmacist Coordination', 'evidence_id': 'E5', 'timing': 'Around Discharge', 'evidence_strength': 'Moderate', 'reason': 'The patient is on multiple medications, multiple diabetes drugs, and has a recent medication change, which benefits from pharmacist review and reconciliation.'}, {'intervention': 'Inpatient Diabetes Education', 'evidence_id': 'E1', 'timing': 'Before discharge', 'evidence_strength': 'Mixed', 'reason': 'The patient has a complex diabetes regimen involving insulin and recent medication changes, and would benefit from education on self-management.'}], 'explanation': ""Consider coordinating a pharmacist review before discharge to help simplify the patient's complex medication and insulin regimen. Inpatient diabetes education should also be considered to support self-management given the recent medication changes. Please note that max blood glucose and A1C results are currently missing and should be collected to better assess glycemic control.""}","{
+  ""risk_factors"": [
+    {""factor"": ""num_medications"", ""value"": ""11"", ""modifiable"": ""Yes"", ""why_it_matters"": ""Taking multiple medications can be difficult for patients to manage at home.""},
+    {""factor"": ""insulin"", ""value"": ""Steady"", ""modifiable"": ""Yes"", ""why_it_matters"": ""Insulin regimens are complex and hard to manage post-discharge.""},
+    {""factor"": ""change"", ""value"": ""Ch"", ""modifiable"": ""Yes"", ""why_it_matters"": ""A recent change in diabetes medications or dosing can cause confusion for the patient at home.""},
+    {""factor"": ""num_diabetes_meds"", ""value"": ""3"", ""modifiable"": ""Yes"", ""why_it_matters"": ""A complex regimen of multiple diabetes drugs increases the risk of medication errors and difficulty with self-management.""}
+  ],
+  ""missing_information"": [
+    {""field"": ""max_glu_serum"", ""why_it_matters"": ""Blood sugar control during the stay is unknown because maximum blood glucose serum was not measured.""},
+    {""field"": ""A1Cresult"", ""why_it_matters"": ""Long-term blood sugar control is unknown because A1C was not measured.""}
+  ],
+  ""recommendations"": [
+    {""intervention"": ""Pharmacist Coordination"", ""evidence_id"": ""E5"", ""timing"": ""Around Discharge"", ""evidence_strength"": ""Moderate"", ""reason"": ""The patient is on multiple medications, multiple diabetes drugs, and has a recent medication change, which benefits from pharmacist review and reconciliation.""},
+    {""intervention"": ""Inpatient Diabetes Education"", ""evidence_id"": ""E1"", ""timing"": ""Before discharge"", ""evidence_strength"": ""Mixed"", ""reason"": ""The patient has a complex diabetes regimen involving insulin and recent medication changes, and would benefit from education on self-management.""}
+  ],
+  ""explanation"": ""Consider coordinating a pharmacist review before discharge to help simplify the patient's complex medication and insulin regimen. Inpatient diabetes education should also be considered to support self-management given the recent medication changes. Please note that max blood glucose and A1C results are currently missing and should be collected to better assess glycemic control.""
+}"
